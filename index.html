@@ -143,50 +143,63 @@
     <!-- Section images superposées -->
     <section class="images-section">
         <div class="container">
-            <!-- Partie gauche -->
+            <div class="superposition">
+                <!-- Partie gauche -->
             <div class="bloc-gauche">
                 <h1> Demandez votre devis en ligne gratuitement !</h1>
                 <p>My Honeymoon, confectionne avec vous des devis sur-mesures 
                     pour votre voyage de noce.</p>
                 <button class="images-bouton" onclick="openDevis()">Demander un devis</button>
-                <img src="/assets/icones/cercles.png" alt="cercles">
+                <img src="assets/icones/cercles.png" alt="cercles">
             </div>
 
             <!-- Partie droite -->
-            <div class="bloc-droit"></div>
+            <div class="bloc-droit">
+                <img src="assets/images/devis.png" alt="">
+            </div>
+            </div>
+            
         </div>
     </section>
 
     <!-- Section My Liste -->
      <section class="myListe-section">
         <div class="container">
-            <img src="/assets/icones/myListe.png" alt="myListe">
-            <p>Avec My Liste, votre famille et vos amis participent à votre voyage de noces …</p>
+            <img src="assets/icones/myListe.png" alt="myListe">
+            <p id="small_text">Avec My Liste, votre famille et vos amis participent à votre voyage de noces …</p>
 
             <div class="etapes">
                 <div class="etape">
                     <div class="icone">
-                        <img src="/assets/icones/Notes.png" alt="notes">
+                        <img src="assets/icones/Notes.png" alt="notes">
                     </div>
-                    <h4>1.</h4>
+                    <div class="texte">
+                        <h4>1.</h4>
                     <p>Remplissez le formulaire votre liste.</p>
+                    </div>
+                    
                 </div>
 
                 <div class="etape">
                     <div class="icone">
-                        <img src="/assets/icones/pinceau.png" alt="pinceau">
+                        <img src="assets/icones/pinceau.png" alt="pinceau">
                     </div>
-                    <h4>2.</h4>
+                    <div class="texte">
+                        <h4>2.</h4>
                     <p>Personnalisez et remplissez votre espace.</p>
+                    </div>
+                    
                 </div>
 
                 <div class="etape">
                     <div class="icone">
-                        <img src="/assets/icones/lettre.png" alt="lettre">
+                        <img src="assets/icones/lettre.png" alt="lettre">
                     </div>
-                    <h4>3.</h4>
+                    <div class="texte">
+                        <h4>3.</h4>
                     <p>Informez vos proches grâce à l’invitation électronique que nous 
                         mettons à votre disposition.</p>
+                    </div>
                 </div>
             </div>
             <button class="discover-button" onclick="discover()">Decouvrir my liste</button>

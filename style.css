@@ -1,4 +1,4 @@
-css: * {
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -104,6 +104,8 @@ body {
 }
 .localisation{
     display: flex;
+    align-items: center;
+    gap: 8px;
     
 }
 .localisation img{
@@ -199,15 +201,159 @@ a{
     margin-top: 100px;
     width: 802px;
     height: 470px;
+    gap: 30px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    
 }
 .bloc-gauche h1{
     font-family: "Kalam", cursive;
     font-size: 2rem;
-    align-items: center;
-     margin-bottom: 20px;
+    margin-bottom: 20px;
 }
 .bloc-gauche p{
     font-family: "Poppins", sans-serif;
     color: #575757;
     font-size: 0.7rem;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.images-bouton{
+    background: white;
+    color: #4a90a4;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.images-bouton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255,255,255,0.3);
+}
+.bloc-gauche img{
+    align-self: flex-end;
+    margin-top: auto;
+    
+}
+.bloc-droit img{
+    height: 470px;
+    width: 702px;
+    border-color: white;
+}
+.bloc-droit{
+    margin-right: -10px;
+}
+.superposition{
+    display: flex;
+}
+
+/* MyListe section */
+.myListe-section {
+    padding: 80px 0;
+    text-align: center;
+}
+#small_text{
+    font-family: "Poppins", sans-serif;
+    color: #575757;
+    font-size: 0.7rem;
+    margin-bottom: 45px;
+}
+.etapes{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+.etape{
+    text-align: center;
+    display: flex;
+    gap: 20px;
+}
+.etape h4{
+    color: #4a90a4;
+}
+.texte{
+    flex-direction: column;
+    text-align: left;
+    margin-top: 25px;
+}
+.texte p{
+    font-family: "Poppins", sans-serif;
+    color: #575757;
+    font-size: 0.7rem;
+}
+.discover-button{
+    background: linear-gradient(135deg, #4a90a4 0%, #357a8a 100%);
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.discover-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(74, 144, 164, 0.3);
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .noces-title {
+        font-size: 2rem;
+    }
+
+    .destinations-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .unique-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .bloc-gauche {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .etapes {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .voyage-noces,
+    .unique-section,
+    .images-section,
+    .myliste-section {
+        padding: 40px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .noces-title {
+        font-size: 1.8rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .destination-card {
+        height: 250px;
+    }
+
+    .bloc-gauche h1 {
+        font-size: 1.6rem;
+    }
+
+    
 }
