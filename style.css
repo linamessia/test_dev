@@ -1,0 +1,213 @@
+css: * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+.kalam-light {
+  font-family: "Kalam", cursive;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.kalam-regular {
+  font-family: "Kalam", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.kalam-bold {
+  font-family: "Kalam", cursive;
+  font-weight: 700;
+  font-style: normal;
+}
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Section voyage de noces */
+.voyage-noces{
+    padding: 60px 0;
+    
+}
+.noces-title{
+    font-size: 2.5rem;
+    font-weight: 400;
+    font-family: "Kalam", cursive;
+    color: #29ABB7;   
+}
+.noces-subtitle{
+    font-size: 0.9rem;
+    font-family: "Poppins", sans-serif;
+    color: #575757;
+    margin-bottom: 40px;
+}
+.destinations-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 13px;
+    margin-top: 40px;
+}
+.destination-card {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 371px;
+    width: 267px;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.destination-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+.destination-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.3);
+    z-index: 1;
+}
+.content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    color: white;
+    z-index: 2;
+}
+.localisation{
+    display: flex;
+    
+}
+.localisation img{
+    height: 20px;
+    width: 20px;
+}
+.destination-title {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+.destination-describe{
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    opacity: 0.9;
+    margin-bottom: 10px;
+}
+.australie{
+    background-image: url('assets/images/australie.png');
+}
+.maldives{
+    background-image: url('assets/images/maldives.png');
+}
+.tanzanie{
+    background-image: url('assets/images/tanzanie.png');
+}
+.thailande{
+    background-image: url('assets/images/thailande.png');
+}
+
+/* Section ce qui nous rend unique */
+.unique{
+    font-size: 2.5rem;
+    font-weight: 400;
+    font-family: "Kalam", cursive;
+    color: #29ABB7;  
+    text-align: center;
+}
+.unique-subtitle{
+    font-size: 0.9rem;
+    font-family: "Poppins", sans-serif;
+    color: #575757;
+    margin-bottom: 40px;
+    text-align: center;
+}
+.unique-content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+.gauche img{
+    width: 576px;
+    height: 301px;
+    margin-bottom: 25px;
+}
+.gauche h4{
+    color: #29ABB7;
+    margin-bottom: 20px;
+}
+.unique-describe{
+    font-family: "Poppins", sans-serif;
+    color: #575757;
+    font-size: 0.7rem;
+}
+a{
+    color: #29ABB7;
+    font-size: 0.7rem;
+}
+.droite{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.describe{
+    display: flex;
+    align-items: flex-start;
+    gap: 70px;
+}
+.describe-content h4{
+    color: #29ABB7;
+}
+.describe-content p{
+    font-family: "Poppins", sans-serif;
+    color: #575757;
+    font-size: 0.7rem;
+}
+
+/* Section images superposées */
+.bloc-gauche{
+    background: #29ABB7;
+    color: white;
+    margin-top: 100px;
+    width: 802px;
+    height: 470px;
+}
+.bloc-gauche h1{
+    font-family: "Kalam", cursive;
+    font-size: 2rem;
+    align-items: center;
+     margin-bottom: 20px;
+}
+.bloc-gauche p{
+    font-family: "Poppins", sans-serif;
+    color: #575757;
+    font-size: 0.7rem;
+}
